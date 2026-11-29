@@ -254,7 +254,8 @@
   },
   "situacoes": [
     "PENDENTE",
-    "POSTADO"
+    "POSTADO",
+    "ENCERRADA"
   ],
   "empresas": [
     {
@@ -6596,7 +6597,7 @@
       "categoria_1": "GRÁFICA",
       "categoria_2": "BRINDES",
       "categoria_3": "COMUNICAÇÃO VISUAL",
-      "situacao": "POSTADO",
+      "situacao": "ENCERRADA",
       "instagram": "https://www.instagram.com/sobralprint",
       "logo": "empresas/sobral_print.webp",
       "descricao": "A sua gráfica, imprimindo ideias!",
@@ -6620,64 +6621,34 @@
           "periodos": []
         },
         "segunda": {
-          "aberto": true,
+          "aberto": false,
           "vinte_quatro_horas": false,
-          "periodos": [
-            {
-              "abre": "08:00",
-              "fecha": "17:30"
-            }
-          ]
+          "periodos": []
         },
         "terca": {
-          "aberto": true,
+          "aberto": false,
           "vinte_quatro_horas": false,
-          "periodos": [
-            {
-              "abre": "08:00",
-              "fecha": "17:30"
-            }
-          ]
+          "periodos": []
         },
         "quarta": {
-          "aberto": true,
+          "aberto": false,
           "vinte_quatro_horas": false,
-          "periodos": [
-            {
-              "abre": "08:00",
-              "fecha": "17:30"
-            }
-          ]
+          "periodos": []
         },
         "quinta": {
-          "aberto": true,
+          "aberto": false,
           "vinte_quatro_horas": false,
-          "periodos": [
-            {
-              "abre": "08:00",
-              "fecha": "17:30"
-            }
-          ]
+          "periodos": []
         },
         "sexta": {
-          "aberto": true,
+          "aberto": false,
           "vinte_quatro_horas": false,
-          "periodos": [
-            {
-              "abre": "08:00",
-              "fecha": "17:30"
-            }
-          ]
+          "periodos": []
         },
         "sabado": {
-          "aberto": true,
+          "aberto": false,
           "vinte_quatro_horas": false,
-          "periodos": [
-            {
-              "abre": "08:00",
-              "fecha": "12:00"
-            }
-          ]
+          "periodos": []
         }
       },
       "whatsapp": "",
@@ -6767,6 +6738,14 @@
       "historico_seguidores": [
         {
           "data": "2026-11-02",
+          "mes": "2026-11",
+          "seguidores": 2558,
+          "anterior": 2558,
+          "variacao": 0,
+          "percentual": 0
+        },
+        {
+          "data": "2026-11-27",
           "mes": "2026-11",
           "seguidores": 2558,
           "anterior": 2558,
@@ -11707,7 +11686,7 @@
       "categoria_1": "SUPLEMENTO",
       "categoria_2": "",
       "categoria_3": "",
-      "situacao": "POSTADO",
+      "situacao": "ENCERRADA",
       "instagram": "https://www.instagram.com/evoxsuplementos",
       "logo": "empresas/evox_suplementos.webp",
       "descricao": "Sua evolução, nossa missão!",
@@ -11770,6 +11749,14 @@
       "historico_seguidores": [
         {
           "data": "2026-11-02",
+          "mes": "2026-11",
+          "seguidores": 4256,
+          "anterior": 4256,
+          "variacao": 0,
+          "percentual": 0
+        },
+        {
+          "data": "2026-11-27",
           "mes": "2026-11",
           "seguidores": 4256,
           "anterior": 4256,
@@ -16930,10 +16917,10 @@
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "Empresa está no google maps, mas porém não contém um endereço registrado.",
-      "data_verificacao": "2026-11-04",
+      "data_verificacao": "2026-11-28",
       "google_maps": true,
       "avaliacoes_link": "",
-      "seguidores_instagram": "1305",
+      "seguidores_instagram": "1691",
       "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
@@ -16941,38 +16928,38 @@
       "facebook_compartilhado": true,
       "horario_funcionamento": {
         "domingo": {
-          "aberto": false,
-          "vinte_quatro_horas": false,
+          "aberto": true,
+          "vinte_quatro_horas": true,
           "periodos": []
         },
         "segunda": {
-          "aberto": false,
-          "vinte_quatro_horas": false,
+          "aberto": true,
+          "vinte_quatro_horas": true,
           "periodos": []
         },
         "terca": {
-          "aberto": false,
-          "vinte_quatro_horas": false,
+          "aberto": true,
+          "vinte_quatro_horas": true,
           "periodos": []
         },
         "quarta": {
-          "aberto": false,
-          "vinte_quatro_horas": false,
+          "aberto": true,
+          "vinte_quatro_horas": true,
           "periodos": []
         },
         "quinta": {
-          "aberto": false,
-          "vinte_quatro_horas": false,
+          "aberto": true,
+          "vinte_quatro_horas": true,
           "periodos": []
         },
         "sexta": {
-          "aberto": false,
-          "vinte_quatro_horas": false,
+          "aberto": true,
+          "vinte_quatro_horas": true,
           "periodos": []
         },
         "sabado": {
-          "aberto": false,
-          "vinte_quatro_horas": false,
+          "aberto": true,
+          "vinte_quatro_horas": true,
           "periodos": []
         }
       },
@@ -16985,7 +16972,7 @@
           "bairro": "",
           "link": "https://maps.app.goo.gl/eThJqotLuEFG7yhN8",
           "instagram": "",
-          "seguidores_instagram": "",
+          "seguidores_instagram": "1691",
           "whatsapp": "",
           "site": "",
           "facebook": "",
@@ -17038,6 +17025,14 @@
           "anterior": 1305,
           "variacao": 0,
           "percentual": 0
+        },
+        {
+          "data": "2026-11-28",
+          "mes": "2026-11",
+          "seguidores": 1691,
+          "anterior": 1305,
+          "variacao": 386,
+          "percentual": 29.58
         }
       ],
       "cliques": {
@@ -17052,10 +17047,14 @@
         "por_mes": {},
         "ultimo_clique": ""
       },
-      "ultima_postagem_instagram": "",
-      "ultimas_postagens_instagram": [],
-      "media_intervalo_postagens_dias": null,
-      "dias_desde_ultima_postagem": null
+      "ultima_postagem_instagram": "2026-11-24",
+      "ultimas_postagens_instagram": [
+        "2026-11-24",
+        "2026-11-24",
+        "2026-11-19"
+      ],
+      "media_intervalo_postagens_dias": 2,
+      "dias_desde_ultima_postagem": 4
     },
     {
       "empresa": "MILON",
@@ -24876,10 +24875,10 @@
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "",
-      "data_verificacao": "2026-11-04",
+      "data_verificacao": "2026-11-28",
       "google_maps": true,
       "avaliacoes_link": "",
-      "seguidores_instagram": "25406",
+      "seguidores_instagram": "25488",
       "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
@@ -24892,34 +24891,64 @@
           "periodos": []
         },
         "segunda": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "terca": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quarta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quinta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sexta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sabado": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "12:00"
+            }
+          ]
         }
       },
       "whatsapp": "",
@@ -24931,7 +24960,7 @@
           "bairro": "Centro",
           "link": "https://maps.app.goo.gl/wpoJHswe3K8XeqCh9",
           "instagram": "",
-          "seguidores_instagram": "",
+          "seguidores_instagram": "25488",
           "whatsapp": "",
           "site": "",
           "facebook": "",
@@ -25014,6 +25043,14 @@
           "anterior": 25406,
           "variacao": 0,
           "percentual": 0
+        },
+        {
+          "data": "2026-11-28",
+          "mes": "2026-11",
+          "seguidores": 25488,
+          "anterior": 25406,
+          "variacao": 82,
+          "percentual": 0.32
         }
       ],
       "cliques": {
@@ -25028,10 +25065,14 @@
         "por_mes": {},
         "ultimo_clique": ""
       },
-      "ultima_postagem_instagram": "",
-      "ultimas_postagens_instagram": [],
-      "media_intervalo_postagens_dias": null,
-      "dias_desde_ultima_postagem": null
+      "ultima_postagem_instagram": "2026-11-27",
+      "ultimas_postagens_instagram": [
+        "2026-11-27",
+        "2026-11-16",
+        "2026-11-12"
+      ],
+      "media_intervalo_postagens_dias": 7.4,
+      "dias_desde_ultima_postagem": 1
     },
     {
       "empresa": "ICLOCK",
@@ -25733,10 +25774,10 @@
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "Empresa com o nome diferente do Google Maps e Instagram.",
-      "data_verificacao": "2026-11-04",
+      "data_verificacao": "2026-11-28",
       "google_maps": true,
       "avaliacoes_link": "",
-      "seguidores_instagram": "18850",
+      "seguidores_instagram": "18860",
       "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
@@ -25749,34 +25790,64 @@
           "periodos": []
         },
         "segunda": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "terca": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quarta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quinta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sexta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sabado": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "13:00"
+            }
+          ]
         }
       },
       "whatsapp": "",
@@ -25788,7 +25859,7 @@
           "bairro": "Centro",
           "link": "https://maps.app.goo.gl/3yjsahYno4cFA4Gu7",
           "instagram": "",
-          "seguidores_instagram": "",
+          "seguidores_instagram": "18860",
           "whatsapp": "",
           "site": "",
           "facebook": "",
@@ -25871,6 +25942,14 @@
           "anterior": 18850,
           "variacao": 0,
           "percentual": 0
+        },
+        {
+          "data": "2026-11-28",
+          "mes": "2026-11",
+          "seguidores": 18860,
+          "anterior": 18850,
+          "variacao": 10,
+          "percentual": 0.05
         }
       ],
       "cliques": {
@@ -25885,10 +25964,14 @@
         "por_mes": {},
         "ultimo_clique": ""
       },
-      "ultima_postagem_instagram": "",
-      "ultimas_postagens_instagram": [],
-      "media_intervalo_postagens_dias": null,
-      "dias_desde_ultima_postagem": null
+      "ultima_postagem_instagram": "2026-10-02",
+      "ultimas_postagens_instagram": [
+        "2026-10-02",
+        "2026-09-28",
+        "2026-09-18"
+      ],
+      "media_intervalo_postagens_dias": 6.9,
+      "dias_desde_ultima_postagem": 57
     },
     {
       "empresa": "CASA DO MARCENEIRO",
@@ -26596,7 +26679,7 @@
       "categoria_1": "MODA FEMININA",
       "categoria_2": "MODA PLUS SIZE",
       "categoria_3": "",
-      "situacao": "PENDENTE",
+      "situacao": "ENCERRADA",
       "instagram": "https://www.instagram.com/zaynefashion",
       "logo": "empresas/zayne_fashion.webp",
       "descricao": "",
@@ -27299,10 +27382,10 @@
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "Não tem resgistro no Google Maps.",
-      "data_verificacao": "2026-11-04",
+      "data_verificacao": "2026-11-28",
       "google_maps": false,
       "avaliacoes_link": "",
-      "seguidores_instagram": "3735",
+      "seguidores_instagram": "3847",
       "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
@@ -27359,6 +27442,14 @@
           "anterior": 3735,
           "variacao": 0,
           "percentual": 0
+        },
+        {
+          "data": "2026-11-28",
+          "mes": "2026-11",
+          "seguidores": 3847,
+          "anterior": 3735,
+          "variacao": 112,
+          "percentual": 3
         }
       ],
       "cliques": {
@@ -27373,10 +27464,14 @@
         "por_mes": {},
         "ultimo_clique": ""
       },
-      "ultima_postagem_instagram": "",
-      "ultimas_postagens_instagram": [],
-      "media_intervalo_postagens_dias": null,
-      "dias_desde_ultima_postagem": null
+      "ultima_postagem_instagram": "2026-11-19",
+      "ultimas_postagens_instagram": [
+        "2026-11-19",
+        "2026-11-19",
+        "2026-11-19"
+      ],
+      "media_intervalo_postagens_dias": 0,
+      "dias_desde_ultima_postagem": 9
     },
     {
       "empresa": "VIDRAÇARIA FÊNIX",
@@ -32158,10 +32253,10 @@
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "",
-      "data_verificacao": "2026-11-04",
+      "data_verificacao": "2026-11-28",
       "google_maps": true,
       "avaliacoes_link": "",
-      "seguidores_instagram": "15925",
+      "seguidores_instagram": "15997",
       "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
@@ -32174,34 +32269,64 @@
           "periodos": []
         },
         "segunda": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "terca": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quarta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quinta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sexta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sabado": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "13:00"
+            }
+          ]
         }
       },
       "whatsapp": "",
@@ -32213,7 +32338,7 @@
           "bairro": "Centro",
           "link": "https://maps.app.goo.gl/iqVvZLebqjujwbUN7",
           "instagram": "",
-          "seguidores_instagram": "",
+          "seguidores_instagram": "15997",
           "whatsapp": "",
           "site": "",
           "facebook": "",
@@ -32296,6 +32421,14 @@
           "anterior": 15925,
           "variacao": 0,
           "percentual": 0
+        },
+        {
+          "data": "2026-11-28",
+          "mes": "2026-11",
+          "seguidores": 15997,
+          "anterior": 15925,
+          "variacao": 72,
+          "percentual": 0.45
         }
       ],
       "cliques": {
@@ -32310,10 +32443,14 @@
         "por_mes": {},
         "ultimo_clique": ""
       },
-      "ultima_postagem_instagram": "",
-      "ultimas_postagens_instagram": [],
-      "media_intervalo_postagens_dias": null,
-      "dias_desde_ultima_postagem": null
+      "ultima_postagem_instagram": "2026-11-24",
+      "ultimas_postagens_instagram": [
+        "2026-11-24",
+        "2026-11-24",
+        "2026-11-19"
+      ],
+      "media_intervalo_postagens_dias": 2.6,
+      "dias_desde_ultima_postagem": 4
     },
     {
       "empresa": "AÇAÍ DO PRIMO",
@@ -32938,23 +33075,23 @@
       "dias_desde_ultima_postagem": null
     },
     {
-      "empresa": "VIESEN",
+      "empresa": "VIESEN SOLUÇÕES EM LIMPEZA",
       "categoria_1": "PRODUTO DE LIMPEZA",
       "categoria_2": "",
       "categoria_3": "",
-      "situacao": "PENDENTE",
+      "situacao": "POSTADO",
       "instagram": "https://www.instagram.com/viesenlimpeza",
-      "logo": "",
-      "descricao": "",
+      "logo": "empresas/viesen_solucoes_em_limpeza.webp",
+      "descricao": "Especialista em produtos de limpeza.",
       "palavras_chave": "produto de limpeza, material de limpeza, loja de limpeza, distribuidora de produtos de limpeza, atacado de limpeza, varejo de limpeza, fornecedor de limpeza, produtos de higiene, limpeza doméstica, limpeza profissional, desinfetante, detergente, sabão em pó, amaciante, água sanitária, limpador multiuso, desengordurante, cera para piso, lustra móveis, álcool em gel, papel higiênico, saco de lixo, esponja de limpeza, pano de chão, rodo e vassoura, balde de limpeza, luvas de limpeza, aromatizante de ambiente, kit limpeza",
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "",
-      "data_verificacao": "",
-      "google_maps": false,
+      "data_verificacao": "2026-11-28",
+      "google_maps": true,
       "avaliacoes_link": "",
       "seguidores_instagram": "",
-      "horario_compartilhado": true,
+      "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
       "site_compartilhado": true,
@@ -32999,7 +33136,55 @@
       "whatsapp": "",
       "site": "",
       "facebook": "",
-      "localizacoes": [],
+      "localizacoes": [
+        {
+          "nome": "",
+          "bairro": "Centro",
+          "link": "",
+          "instagram": "",
+          "seguidores_instagram": "",
+          "whatsapp": "",
+          "site": "",
+          "facebook": "",
+          "horario_funcionamento": {
+            "domingo": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "segunda": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "terca": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "quarta": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "quinta": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "sexta": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "sabado": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            }
+          }
+        }
+      ],
       "bairro": "",
       "localizacao": "",
       "historico_seguidores": [],
@@ -36196,19 +36381,19 @@
       "categoria_1": "FILTROS E PURIFICADOR DE ÁGUA",
       "categoria_2": "",
       "categoria_3": "",
-      "situacao": "PENDENTE",
+      "situacao": "POSTADO",
       "instagram": "https://www.instagram.com/sobralfiltros.oficial",
-      "logo": "",
+      "logo": "empresas/sobral_filtros.webp",
       "descricao": "",
       "palavras_chave": "",
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "",
-      "data_verificacao": "",
-      "google_maps": false,
+      "data_verificacao": "2026-11-29",
+      "google_maps": true,
       "avaliacoes_link": "",
       "seguidores_instagram": "",
-      "horario_compartilhado": true,
+      "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
       "site_compartilhado": true,
@@ -36253,21 +36438,71 @@
       "whatsapp": "",
       "site": "",
       "facebook": "",
-      "localizacoes": [],
+      "localizacoes": [
+        {
+          "nome": "",
+          "bairro": "Centro",
+          "link": "https://maps.app.goo.gl/TXH9yMVrk4pYeQGY6",
+          "instagram": "",
+          "seguidores_instagram": "",
+          "whatsapp": "",
+          "site": "",
+          "facebook": "",
+          "horario_funcionamento": {
+            "domingo": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "segunda": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "terca": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "quarta": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "quinta": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "sexta": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "sabado": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            }
+          }
+        }
+      ],
       "bairro": "",
       "localizacao": "",
       "historico_seguidores": [],
       "cliques": {
-        "total": 0,
+        "total": 2,
         "whatsapp": 0,
-        "instagram": 0,
-        "localizacao": 0,
+        "instagram": 1,
+        "localizacao": 1,
         "google": 0,
         "site": 0,
         "facebook": 0,
         "avaliacoes": 0,
-        "por_mes": {},
-        "ultimo_clique": ""
+        "por_mes": {
+          "2026-11": 2
+        },
+        "ultimo_clique": "2026-11-29 03:25"
       },
       "ultima_postagem_instagram": "",
       "ultimas_postagens_instagram": [],
