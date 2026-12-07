@@ -3077,16 +3077,18 @@
         }
       ],
       "cliques": {
-        "total": 0,
+        "total": 1,
         "whatsapp": 0,
-        "instagram": 0,
+        "instagram": 1,
         "localizacao": 0,
         "google": 0,
         "site": 0,
         "facebook": 0,
         "avaliacoes": 0,
-        "por_mes": {},
-        "ultimo_clique": ""
+        "por_mes": {
+          "2026-12": 1
+        },
+        "ultimo_clique": "2026-12-07 00:36"
       },
       "ultima_postagem_instagram": "2026-11-10",
       "ultimas_postagens_instagram": [
@@ -38710,23 +38712,23 @@
       "dias_desde_ultima_postagem": null
     },
     {
-      "empresa": "SG",
+      "empresa": "SG PROTEÇÃO PATRIMONIAL",
       "categoria_1": "PROTEÇÃO VEICULAR",
       "categoria_2": "",
       "categoria_3": "",
-      "situacao": "PENDENTE",
+      "situacao": "POSTADO",
       "instagram": "https://www.instagram.com/sgprotecaoveicular",
-      "logo": "",
-      "descricao": "",
+      "logo": "empresas/sg_protecao_patrimonial.png",
+      "descricao": "Segurança garantida!",
       "palavras_chave": "proteção veicular, associação veicular, cobertura auto, seguro de carro, assistência 24h, roubo e furto, colisão veicular, incêndio veicular, perda total, guincho 24 horas, carro reserva, rastreador para carro, monitoramento veicular, proteção contra terceiros, proteção para motos, proteção para caminhões, proteção para frotas",
       "palavras_chave_personalizadas": "",
       "info_ia": "",
       "informacoes_investigar": "",
-      "data_verificacao": "",
-      "google_maps": false,
+      "data_verificacao": "2026-12-07",
+      "google_maps": true,
       "avaliacoes_link": "",
-      "seguidores_instagram": "",
-      "horario_compartilhado": true,
+      "seguidores_instagram": "17069",
+      "horario_compartilhado": false,
       "instagram_compartilhado": true,
       "whatsapp_compartilhado": true,
       "site_compartilhado": true,
@@ -38738,43 +38740,160 @@
           "periodos": []
         },
         "segunda": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "terca": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quarta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "quinta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sexta": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "18:00"
+            }
+          ]
         },
         "sabado": {
-          "aberto": false,
+          "aberto": true,
           "vinte_quatro_horas": false,
-          "periodos": []
+          "periodos": [
+            {
+              "abre": "08:00",
+              "fecha": "12:00"
+            }
+          ]
         }
       },
       "whatsapp": "",
       "site": "",
       "facebook": "",
-      "localizacoes": [],
+      "localizacoes": [
+        {
+          "nome": "",
+          "bairro": "Centro",
+          "link": "https://maps.app.goo.gl/QL4UhJGMi1zT2BYaA",
+          "instagram": "",
+          "seguidores_instagram": "17069",
+          "whatsapp": "",
+          "site": "",
+          "facebook": "",
+          "horario_funcionamento": {
+            "domingo": {
+              "aberto": false,
+              "vinte_quatro_horas": false,
+              "periodos": []
+            },
+            "segunda": {
+              "aberto": true,
+              "vinte_quatro_horas": false,
+              "periodos": [
+                {
+                  "abre": "08:00",
+                  "fecha": "18:00"
+                }
+              ]
+            },
+            "terca": {
+              "aberto": true,
+              "vinte_quatro_horas": false,
+              "periodos": [
+                {
+                  "abre": "08:00",
+                  "fecha": "18:00"
+                }
+              ]
+            },
+            "quarta": {
+              "aberto": true,
+              "vinte_quatro_horas": false,
+              "periodos": [
+                {
+                  "abre": "08:00",
+                  "fecha": "18:00"
+                }
+              ]
+            },
+            "quinta": {
+              "aberto": true,
+              "vinte_quatro_horas": false,
+              "periodos": [
+                {
+                  "abre": "08:00",
+                  "fecha": "18:00"
+                }
+              ]
+            },
+            "sexta": {
+              "aberto": true,
+              "vinte_quatro_horas": false,
+              "periodos": [
+                {
+                  "abre": "08:00",
+                  "fecha": "18:00"
+                }
+              ]
+            },
+            "sabado": {
+              "aberto": true,
+              "vinte_quatro_horas": false,
+              "periodos": [
+                {
+                  "abre": "08:00",
+                  "fecha": "12:00"
+                }
+              ]
+            }
+          }
+        }
+      ],
       "bairro": "",
       "localizacao": "",
-      "historico_seguidores": [],
+      "historico_seguidores": [
+        {
+          "data": "2026-12-07",
+          "mes": "2026-12",
+          "seguidores": 17069,
+          "anterior": 17069,
+          "variacao": 0,
+          "percentual": 0
+        }
+      ],
       "cliques": {
         "total": 0,
         "whatsapp": 0,
@@ -38787,10 +38906,14 @@
         "por_mes": {},
         "ultimo_clique": ""
       },
-      "ultima_postagem_instagram": "",
-      "ultimas_postagens_instagram": [],
-      "media_intervalo_postagens_dias": null,
-      "dias_desde_ultima_postagem": null
+      "ultima_postagem_instagram": "2026-12-05",
+      "ultimas_postagens_instagram": [
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-03"
+      ],
+      "media_intervalo_postagens_dias": 1.1,
+      "dias_desde_ultima_postagem": 2
     },
     {
       "empresa": "UNIÃO",
@@ -39827,7 +39950,7 @@
       "categoria_1": "LOJA DE CELULAR",
       "categoria_2": "ASSISTÊNCIA TÉCNICA DE CELULAR",
       "categoria_3": "",
-      "situacao": "PENDENTE",
+      "situacao": "POSTADO",
       "instagram": "https://www.instagram.com/ivoiphones_sobral",
       "logo": "empresas/ivo_iphones.webp",
       "descricao": "Assistência técnica especializada, compra, venda e troca de dispositivos.",
